@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fjalla+One&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Rubik+Glitch+Pop&display=swap');
+@import "tailwindcss";
+
+
+*{
+    font-family: Outfit;
+}
+
+.active hr{
+    @apply block
+}
+
+.bg-primary{
+    background: #5F6FFF;
+}
+.text-primary{
+    color: #5F6FFF;
+}
+.grid-cols-auto{
+    grid-template-columns: repeat(auto-fill ,minmax(200px,1fr));
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
